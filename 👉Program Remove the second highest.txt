@@ -1,0 +1,3 @@
+👉Program Remove the second highest element from the 
+👉Java program to input name, middle name and surname of a person and print only the initialsHashMap.
+👉What are other immutable classes in Java apart from String?
